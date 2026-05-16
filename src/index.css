@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+  
+  --color-brand-primary: #2D5A27;    /* Deep Forest Green */
+  --color-brand-secondary: #F3F6F1;  /* Sage Background */
+  --color-brand-accent: #7AA874;     /* Sage Green Accent */
+  --color-brand-surface: #FFFFFF;    /* Pure White Surface */
+  --color-brand-border: #D1D9CD;     /* Muted Border */
+  --color-brand-text-main: #1A2E1A;  /* Dark Text */
+  --color-brand-text-muted: #5C6B58; /* Muted Text */
+  --color-brand-warning-bg: #FDEEDC; /* Amber BG */
+  --color-brand-warning-text: #B45309; /* Amber Text */
+  --color-brand-danger-bg: #FEF2F2;  /* Red BG */
+  --color-brand-danger-text: #B91C1C; /* Red Text */
+}
+
+@layer base {
+  body {
+    @apply bg-brand-secondary text-brand-text-main antialiased font-sans;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+}
+
+.markdown-body {
+  @apply prose prose-slate max-w-none prose-sm;
+  @apply text-brand-text-main leading-relaxed;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  @apply text-brand-primary font-bold mt-4 mb-2;
+}
+
+.markdown-body ul {
+  @apply list-disc pl-5 mb-4 space-y-1;
+}
+
+.markdown-body p {
+  @apply mb-3;
+}
+
+.card-professional {
+  @apply bg-brand-surface rounded-3xl border border-brand-border shadow-md overflow-hidden;
+}
+
+.btn-professional {
+  @apply bg-brand-primary text-white font-bold py-4 rounded-2xl shadow-lg active:scale-95 transition-all;
+}

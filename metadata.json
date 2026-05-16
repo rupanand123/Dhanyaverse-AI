@@ -1,0 +1,11 @@
+{
+  "name": "Dhanyaverse AI",
+  "description": "AI-powered agricultural advisor for crop health detection and smart farming guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
